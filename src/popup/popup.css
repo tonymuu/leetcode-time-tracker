@@ -1,0 +1,21 @@
+body { width: 320px; }
+#app { padding: 12px; gap: 10px; }
+
+/* The full product name has to share the header with the sync badge. */
+#app h1 { font-size: 15px; }
+
+.brand-mark {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, var(--accent), #ff6b35);
+  flex: none;
+}
+
+#sessionCard { padding: 12px; }
+#problemTitle { font-weight: 600; font-size: 13px; }
+#stateNote { margin-top: 4px; }
+
+#topList .item { padding: 5px 0; font-size: 12px; }
+#topList .item .t { flex: 1; min-width: 0; }
+#topList .item .d { font-family: var(--mono); color: var(--text-dim); flex: none; }

@@ -1,0 +1,17 @@
+{
+  "name": "leetcode-time-tracker",
+  "version": "1.0.0",
+  "description": "Firefox extension that tracks time spent on LeetCode problems and syncs across devices.",
+  "private": true,
+  "scripts": {
+    "test": "node test/run.js",
+    "check": "node tools/check.js",
+    "verify": "node tools/check.js && node test/run.js",
+    "start": "web-ext run --source-dir .",
+    "build": "web-ext build --source-dir . --overwrite-dest",
+    "lint": "web-ext lint --source-dir ."
+  },
+  "devDependencies": {
+    "web-ext": "^8.3.0"
+  }
+}

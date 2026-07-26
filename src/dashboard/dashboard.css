@@ -1,0 +1,43 @@
+.page { max-width: 960px; margin: 0 auto; padding: 20px 16px; gap: 14px; }
+
+.brand-mark {
+  width: 26px; height: 26px; border-radius: 7px;
+  background: linear-gradient(135deg, var(--accent), #ff6b35);
+  flex: none;
+}
+
+.hero { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.hero-main { min-width: 150px; }
+.hero-hours { font-family: var(--mono); font-size: 42px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.hero-hours .unit { font-size: 20px; color: var(--text-dim); margin-left: 3px; }
+
+.stats.six { grid-template-columns: repeat(6, 1fr); }
+@media (max-width: 720px) { .stats.six { grid-template-columns: repeat(3, 1fr); } }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .cols { grid-template-columns: 1fr; } }
+
+.chart { width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .axis { fill: var(--text-dim); font-size: 10px; font-family: var(--mono); }
+.chart .grid { stroke: var(--border); stroke-width: 1; }
+.chart rect.b { fill: var(--accent); }
+.chart rect.b:hover { fill: #ff6b35; }
+.chart path.line { fill: none; stroke: var(--accent); stroke-width: 2; }
+.chart path.area { fill: var(--accent); opacity: .12; }
+.chart line.goal { stroke: var(--easy); stroke-dasharray: 4 3; stroke-width: 1.5; }
+
+button.range { padding: 3px 9px; font-size: 12px; }
+button.range.on { background: var(--accent); border-color: var(--accent); color: #1a1a1a; font-weight: 600; }
+
+.scroll { max-height: 420px; overflow: auto; margin: 0 -12px -12px; padding: 0 12px; }
+.scroll table { min-width: 100%; }
+.scroll thead th { position: sticky; top: 0; background: var(--bg-raised); z-index: 1; }
+
+.dbar { display: flex; height: 10px; border-radius: 99px; overflow: hidden; background: var(--bg-sunken); margin-bottom: 10px; }
+.dbar i { display: block; height: 100%; }
+
+.device { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid var(--border); }
+.device:first-child { border-top: none; }
+
+button.icon { padding: 2px 7px; font-size: 12px; line-height: 1.3; }
